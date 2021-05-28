@@ -1,0 +1,3 @@
+Welcome to the Repo-17 wiki!
+PROBLEM DEFINITION:
+To construct a compact semi-automatic buggy bot which runs on battery as well as solar energy and is capable to dodge obstacles and move on different terrain, having a battery life of 3 hours along with charging time, response time and gear changing time do not exceed half an hour, 2 seconds and 3 seconds respectively, inclusive of properties such as switching on headlights and 360 degrees rotating of the sensor.
