@@ -30,19 +30,20 @@ Morphological Chart
 |4| Indications |Using LEDs| Using buzzer|
 
 Generated Concepts
-Concept 1
-(https://photos.google.com/photo/AF1QipMxehbX6RCMje5ob2QsWouBxI6OBU6-BLB9__3O)
 
-Concept 2
-(https://photos.google.com/photo/AF1QipMrfDR1YPzgUvOkH8FGc6EaJ2qFDU8TNxvonopp)
+concept 1
+![](https://github.com/I-div-Even-2021/Repo-17/blob/30308b82f4ecc47a43b19a6a6dfb9ecccc57b463/stair%20climbing%20bot.jpg)
 
-Concept 3
-(https://photos.google.com/photo/AF1QipM6yUI7grcRQHoPVYrRezliUuxSIY7qPW1Wx9_q)
-
-Concept 4
-(https://photos.google.com/photo/AF1QipOZpBWBF1MDrxTD3Y5ZhJ9VgSg_ax2HiyN2SpyM)
+concept 2
+![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%202.png)
 
 
+concept 3
+![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%203.png)
+
+
+concept 4
+![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%204.png)
 
 
 	
