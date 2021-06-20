@@ -1,4 +1,4 @@
-*Introduction:
+1. *Introduction:
 Buggy bot is a machine or a robot which can move from one place to another on any kind of surface. It is usually a four wheeler, chassis consists of wheels, motor and other sensors. They are usually used to carry loads and for spying too. You can build a buggy bot to move around using a particular coding language. It can be installed with certain sensors such as Temperature and direction sensors.
 
 *General requirements for buggy bot:
