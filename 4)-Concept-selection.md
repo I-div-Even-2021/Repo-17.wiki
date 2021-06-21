@@ -17,6 +17,9 @@ Pugh chart
 |3|Portability|5|N|Datum|N|P|
 |4|Use of Standard parts|6|P|Datum|P|P|
 |5|Cost|7|P|Datum|N|P|
+| |+score| |28|0|29|33|
+| |-score| |5|0| 12|0|
+| |Total|  |23|0|17|33|
 
 DESIGN 1
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/stair%20climbing%20bot.jpg)
