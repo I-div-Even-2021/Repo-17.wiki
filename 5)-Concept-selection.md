@@ -28,9 +28,11 @@ DESIGN 2
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%202.png)
 
 DESIGN 3
+
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%203.png)
 
 DESIGN 4
+
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%204.png)
 
 
@@ -57,6 +59,12 @@ B.  Justification
 | |Portability| P| This mechanism has less density as compared to design 2 so it is portable|
 | |Use of Standard parts |P| Since we are using rocker, bogie, tyres, connectors which is lesser in number compared to design 2 |
 | |Cost| P| Due to limited number of components in rocker bogie mechanism it is cost efficient compared to design 2 |
+
+C. Selected Design
+
+Design 4
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%204.png)
 
 
 
