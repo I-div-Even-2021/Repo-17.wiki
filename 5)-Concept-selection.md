@@ -66,6 +66,54 @@ Design 4
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%204.png)
 
+D. Product architecture
+|    Movement   |    Response    |      Sensing and detection   |     Controls   |
+|---------------|----------------|------------------------------|----------------|
+|move on different terrains| alert when battery is low| temperature sensing| machine ON and OFF|
+|climb the stairs| giving out buzzer sound | motion detection| control will be semiautomatic|
+| |lighting of the LED| obstacle (stairs) detection| ON and OFF with blinking of LED|
+| |alerting when there is rise in temperature| | receiving and sending the signal about temperature rise|
+|   |  |   |  |
+|motion unit | output unit | info unit | input unit |
+
+SUBSYSTEMS
+
+1. Motion unit
+2. Output unit
+3. Info unit
+4. Input unit
+
+Motion Unit
+|Motion Unit| Output Unit | Info Unit | Input Unit | 
+|-----------|-------------|-----------|------------|
+|Material interaction| NO | NO | NO |
+|Data interaction| YES | YES | YES |
+|spatial interaction| NO | YES | YES |
+
+Output Unit
+|Output Unit| Motion Unit | Info Unit | Input Unit | 
+|-----------|-------------|-----------|------------|
+|Material interaction| NO | NO | NO |
+|Data interaction| YES | YES | YES |
+|spatial interaction| NO  | YES | YES |
+
+Info Unit
+|Info Unit  | Output Unit | Motion Unit | Input Unit | 
+|-----------|-------------|-------------|------------|
+|Material interaction| NO | NO | NO |
+|Data interaction| YES | YES |  YES|
+|spatial interaction| YES | YES | YES |
+
+Input Unit
+|Input Unit| Output Unit | Info Unit | Motion Unit | 
+|-----------|-------------|-----------|------------|
+|Material interaction| NO | NO | NO |
+|Data interaction| YES | YES | YES |
+|spatial interaction| YES | YES | YES |
+
+
+
+
 
 
 
