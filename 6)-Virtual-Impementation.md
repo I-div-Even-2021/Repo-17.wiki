@@ -14,6 +14,22 @@ LEDs
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/87d41dfda621600adf2530b9538bd41905ce3376/LED.png)
 
+ARDUINO UNO
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/arduino%20uno.png)
+
+BUZZER
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/buzzer.png)
+
+IR PROXIMITY SENSOR
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/ir%20proximity.png)
+
+STEP CLIMBING BOT
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/buggy%20bot.png)
+
 # BILL OF MATERIALS
 
 |SL.NO| Component Name| Quantity| Specification| Dimensions|
