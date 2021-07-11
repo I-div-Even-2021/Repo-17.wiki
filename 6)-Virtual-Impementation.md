@@ -57,7 +57,7 @@ Flowcharts:
 
 2)IR Proximity Sensor:
 
-
+![](https://github.com/I-div-Even-2021/Repo-17/blob/9fcdfef252374345e58bc8ea8eb3b1a2e19d9069/Screenshot%20(683).png)
 
 3)Tilt Sensor:
 
