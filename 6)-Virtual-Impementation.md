@@ -46,3 +46,6 @@ STEP CLIMBING BOT
 |10| Piezo| 1| For alerting the different temperatures| L=8mm,W=12mm,H=8mm|
 
 
+![](https://github.com/I-div-Even-2021/Repo-17/blob/e517c61ea9a6633fb11e15fe87d1d506d45ef2b4/autodesk%20inventor.png)
+
+
