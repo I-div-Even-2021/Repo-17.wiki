@@ -59,4 +59,8 @@ Flowcharts:
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/7a5982e0c7e2a0634901d07cd7cd9650c36d6fd3/Screenshot%20(677).png)
 
+3)Tilt Sensor:
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png)
+
 
