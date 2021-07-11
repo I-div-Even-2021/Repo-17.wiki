@@ -45,6 +45,10 @@ STEP CLIMBING BOT
 |9| Wheels| 4-6| For moving the vehicle| diameter|
 |10| Piezo| 1| For alerting the different temperatures| L=8mm,W=12mm,H=8mm|
 
+Flowcharts:
+
+1)Temperature sensor:
+
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/dfda9e1f878b7bbd4b7a18fa39c5b0698e238004/Screenshot%20(675).png)
 
 
