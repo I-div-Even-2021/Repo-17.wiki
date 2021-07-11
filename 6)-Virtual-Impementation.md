@@ -26,7 +26,7 @@ LEDs
 |6| |IR Proximity Sensor| |1| |To detect the distance until the obstacle| |L=58mm,W=17.6mm|
 |7| |Single Strand Wires(Red,Green,Yellow)| |As much as required| |For connections| |-|
 |8| |DC motor(10-15V)| |1| |For converting of energies| |L=131.8mm,W=36mm,H=36mm|
-|9| |Wheels| |4-6| |For moving the vehicle| |diameter |
+|9| |Wheels| |4-6| |For moving the vehicle| |diameter|
 |10| |Piezo| |1| |For alerting the different temperatures| |L=8mm,W=12mm,H=8mm|
 
 
