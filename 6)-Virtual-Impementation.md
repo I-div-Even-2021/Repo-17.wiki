@@ -53,7 +53,7 @@ Flowcharts:
 
 1)Temperature sensor:
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/dfda9e1f878b7bbd4b7a18fa39c5b0698e238004/Screenshot%20(675).png)
+
 
 2)IR Proximity Sensor:
 
