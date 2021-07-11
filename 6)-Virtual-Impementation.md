@@ -13,3 +13,20 @@ TEMPERATURE SENSOR (TMP36)
 LEDs
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/87d41dfda621600adf2530b9538bd41905ce3376/LED.png)
+
+# BILL OF MATERIALS
+
+|SL.NO| |Component Name| |Quantity| |Specification| |Dimensions|
+|-----| |--------------| |--------| |-------------| |----------|
+|1| |Arduino| |1| |-| |L=68.6mm,W=53.4mm,H=12.5mm|
+|2| |Breadboard| |1| |-| |L=55mm,W=85mm,H=9.7mm|
+|3| |LED| |1| |For alarming| |diameter 10mm|
+|4| |Temperature Sensor| |1| |To detect high or low temperatures | |L=35mm,W=13mm,H=5mm|
+|5| |Tilt Sensor| |1| |To measure the angle of tilt| |L=30mm,W=14mm,H=6mm|
+|6| |IR Proximity Sensor| |1| |To detect the distance until the obstacle| |L=58mm,W=17.6mm|
+|7| |Single Strand Wires(Red,Green,Yellow)| |As much as required| |For connections| |-|
+|8| |DC motor(10-15V)| |1| |For converting of energies| |L=131.8mm,W=36mm,H=36mm|
+|9| |Wheels| |4-6| |For moving the vehicle| |diameter |
+|10| |Piezo| |1| |For alerting the different temperatures| |L=8mm,W=12mm,H=8mm|
+
+
