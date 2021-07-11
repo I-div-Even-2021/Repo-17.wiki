@@ -14,6 +14,10 @@ LEDs
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/87d41dfda621600adf2530b9538bd41905ce3376/LED.png)
 
+DC MOTOR
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/7e7d3665df47ed394cf56b79fca7a2853bcebd6e/dc.png)
+
 ARDUINO UNO
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/arduino%20uno.png)
