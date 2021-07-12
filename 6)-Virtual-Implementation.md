@@ -79,3 +79,8 @@ STEP CLIMBING BOT
 |4| IR Proximity Sensor| 1| 5V| 35mA| 35mA|
 |5| Tilt Sensor| 1| 3.3| 10mA| 10mA|   
 
+**# Required Voltage and Current Supplies**
+
+* 12V 300mA Supply
+Assuming the factor of safety (FOS) as 1.2
+
