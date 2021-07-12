@@ -47,6 +47,13 @@ STEP CLIMBING BOT
 
 https://www.tinkercad.com/things/9J4bz45GSrk-copy-of-pir-motion-sensor-with-arduino-blocks/editel?sharecode=sB8oXt-MihJtMusJosBjxf89JEUMe2ihvxorlpJiZsA
 
+2)DC Motor:
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/cb8491871746b34dcce73e57fe7c19e7ed906d29/Screenshot%20(686).png)
+
+https://www.tinkercad.com/things/2jnUOavV2Bl-cool-hillar/editel?sharecode=O_JQTVs35RsRMHjaevahw44xExDnX4hzEMbHRX32K9w
+
+
 # BILL OF MATERIALS
 
 |SL.NO| Component Name| Quantity| Specification| Dimensions| Weight|
