@@ -70,5 +70,12 @@ STEP CLIMBING BOT
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png)
 
 
-
+**# Battery Sizing**
+|Sl.no| Component| Quantity| Voltage| Current| Total Current|
+|-----|----------|---------|--------|--------|--------------|
+|1| DC Motor| 1| 12V| 300mA| 300mA|
+|2| Buzzer| 1| 5V| 10mA| 10mA|
+|3| LED| 1| 2V| 20mA| 20mA|
+|4| IR Proximity Sensor| 1| 5V| 35mA| 35mA|
+|5| Tilt Sensor| 1| 3.3| 10mA| 10mA|   
 
