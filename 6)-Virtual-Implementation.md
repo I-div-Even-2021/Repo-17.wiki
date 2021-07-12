@@ -43,6 +43,7 @@ STEP CLIMBING BOT
 *Tinkercad:
 
 1)IR Proximity Sensor:
+
  ![](https://github.com/I-div-Even-2021/Repo-17/blob/b8f63820baf015a33535a892f33ae49248386311/Screenshot%20(685).png)
 
 https://www.tinkercad.com/things/9J4bz45GSrk-copy-of-pir-motion-sensor-with-arduino-blocks/editel?sharecode=sB8oXt-MihJtMusJosBjxf89JEUMe2ihvxorlpJiZsA
@@ -58,6 +59,13 @@ https://www.tinkercad.com/things/2jnUOavV2Bl-cool-hillar/editel?sharecode=O_JQTV
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/3f4c4d555cab8e78161aa286460d36798af8d603/Screenshot%20(687).png)
 
 https://www.tinkercad.com/things/clQ6Spav2pR-frantic-snaget-albar/editel?sharecode=gYhziVJEezWWXbmAPpWzpBze0mkmUMxejoylWPI1hio
+
+4)Temperature Sensor:
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/aa3edffa34610d4ff18957d6c8719ed63a5563c6/Screenshot%20(688).png)
+
+https://www.tinkercad.com/things/gIvaIL386Wz-brilliant-bigery-vihelmo/editel?sharecode=Za7g63USC17fiqUI_7BBRfsx2gIPIBEKBCs--eiVHkQ
+
 
 
 # BILL OF MATERIALS
