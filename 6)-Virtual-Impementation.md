@@ -30,9 +30,15 @@ IR PROXIMITY SENSOR
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/ir%20proximity.png)
 
+STEPS (OBSTACLE)
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/3c606378be85978106cfb656e1d8d0fff814c2f7/stairs.png)
+
 STEP CLIMBING BOT
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/buggy%20bot.png)
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/ffa0be14cdbeaf093aea9a5f9b16b6247c9b98a0/xyz.png)
 
 # BILL OF MATERIALS
 
@@ -46,7 +52,7 @@ STEP CLIMBING BOT
 |6| IR Proximity Sensor| 1| To detect the distance until the obstacle| L=58mm,W=17.6mm|
 |7| Single Strand Wires(Red,Green,Yellow)| As much as required| For connections| -|
 |8| DC motor(10-15V)|1| For converting of energies| L=131.8mm,W=36mm,H=36mm|
-|9| Wheels| 4-6| For moving the vehicle| diameter|
+|9| Wheels| 4-6| For moving the vehicle| diameter=4mm|
 |10| Piezo| 1| For alerting the different temperatures| L=8mm,W=12mm,H=8mm|
 
 *Flowcharts:
@@ -62,5 +68,7 @@ STEP CLIMBING BOT
 3)Tilt Sensor:
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png)
+
+
 
 
