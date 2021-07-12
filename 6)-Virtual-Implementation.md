@@ -53,6 +53,12 @@ https://www.tinkercad.com/things/9J4bz45GSrk-copy-of-pir-motion-sensor-with-ardu
 
 https://www.tinkercad.com/things/2jnUOavV2Bl-cool-hillar/editel?sharecode=O_JQTVs35RsRMHjaevahw44xExDnX4hzEMbHRX32K9w
 
+3)Tilt Sensor:
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/3f4c4d555cab8e78161aa286460d36798af8d603/Screenshot%20(687).png)
+
+https://www.tinkercad.com/things/clQ6Spav2pR-frantic-snaget-albar/editel?sharecode=gYhziVJEezWWXbmAPpWzpBze0mkmUMxejoylWPI1hio
+
 
 # BILL OF MATERIALS
 
