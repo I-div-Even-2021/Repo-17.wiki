@@ -57,15 +57,15 @@ STEP CLIMBING BOT
 
 *Flowcharts:
 
-1)Temperature sensor:
+_**# 1) Temperature sensor:**_
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/3b7bc36e9e72709ad9a73021e42452a5a3e9a728/Screenshot%20(684).png)
 
-2)IR Proximity Sensor:
+_**# 2) IR Proximity Sensor:**_
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/9fcdfef252374345e58bc8ea8eb3b1a2e19d9069/Screenshot%20(683).png)
 
-3)Tilt Sensor:
+_**# 3) Tilt Sensor:**_
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png)
 
