@@ -113,24 +113,42 @@ _**# 3) Tilt Sensor:**_
 
 * DC MOTOR
 
-Diameter of the wheel=(d) = 4cm = 0.04m
-Total Volume of the links = (14 x 2 x 0.5 cm^3+ 20 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3)+(7 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3+ 11 x 2 x 0.5 cm^3)
-                          = 2(14+20+7)cm^3 +2(7+7+11)cm^3
-                          = 2(41)cm^3 + 2(25)cm^3
-                          = 82 cm^3+ 50 cm^3
-                          =132 cm^3
-Density of the aluminium sheet = 2.70 g/cm^3
-Mass of the links = Density x volume = 2.70 x 132
-                  = 356.40 g = 0.3564 kg
-Weight of the wheel = (104 x 6)g = 624g
-Total mass of the body = 356.40 g + 624g = 980.40 g = 0.9804 kg
-g = 9.8 m\s^2
-T=(M x g x d)/2= (0.9804 x 9.8 x 0.1)/2
-              T = 0.9607/2
-              T = 0.4803 kg-cm
-T(total torque) = T x Factor of safety
-                = 0.4803 x 1.5
-                = 0.7204 kg-cm
+**Diameter of the wheel=(d) = 4cm = 0.04m
+
+**Total Volume of the links = (14 x 2 x 0.5 cm^3+ 20 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3)+(7 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3+ 11 x 2 x 0.5 cm^3)
+
+                         ** = 2(14+20+7)cm^3 +2(7+7+11)cm^3
+
+                         ** = 2(41)cm^3 + 2(25)cm^3
+
+                         ** = 82 cm^3+ 50 cm^3
+
+                         ** =132 cm^3
+
+**Density of the aluminium sheet = 2.70 g/cm^3
+
+**Mass of the links = Density x volume = 2.70 x 132
+
+                **= 356.40 g = 0.3564 kg
+
+**Weight of the wheel = (104 x 6)g = 624g
+
+**Total mass of the body = 356.40 g + 624g = 980.40 g = 0.9804 kg
+
+**g = 9.8 m\s^2
+
+**T=(M x g x d)/2= (0.9804 x 9.8 x 0.1)/2 
+
+             ** T = 0.9607/2
+
+             ** T = 0.4803 kg-cm
+
+**T(total torque) = T x Factor of safety
+
+               ** = 0.4803 x 1.5
+
+               ** = 0.7204 kg-cm
+
 **# Considering the total torque value, we are using the 12V,30 rpm DC Motor, that has the torque of 4 kg-cm. 
 
 
@@ -138,6 +156,7 @@ T(total torque) = T x Factor of safety
 
 
 **# Battery Sizing**
+
 |Sl.no| Component| Quantity| Voltage| Current| Total Current|
 |-----|----------|---------|--------|--------|-----------------------------|
 |1| DC Motor,30 rpm| 6| 12V| 300mA| 300mA for 1 wheel, total 1800mA for six wheels|
@@ -150,9 +169,11 @@ T(total torque) = T x Factor of safety
 
 **# Total Power Requirement**
 
-*For 12V-1800mA, 2V-40mA, 5V-165mA, 3.3V-10mA 
-By multiplying the Factor of Safety (FOS) = 1.2 we get:
-Required supply for 12V is (1800mA x 1.2)= 2160mA= 2.16A, for 2V is (40mA x 1.2)= 48mA= 0.048A, for 5V is (165mA x 1.2)= 198mA= 0.198A,for 3.3V is 
+**For 12V-1800mA, 2V-40mA, 5V-165mA, 3.3V-10mA
+ 
+**By multiplying the Factor of Safety (FOS) = 1.2 we get:
+
+**Required supply for 12V is (1800mA x 1.2)= 2160mA= 2.16A, for 2V is (40mA x 1.2)= 48mA= 0.048A, for 5V is (165mA x 1.2)= 198mA= 0.198A,for 3.3V is 
 (10mA x 1.2)= 12mA= 0.012A
 
 
