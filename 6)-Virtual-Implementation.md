@@ -105,18 +105,24 @@ _**# 3) Tilt Sensor:**_
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png)
 
+** #
+
 
 **# Battery Sizing**
 |Sl.no| Component| Quantity| Voltage| Current| Total Current|
-|-----|----------|---------|--------|--------|--------------|
-|1| DC Motor| 1| 12V| 300mA| 300mA|
+|-----|----------|---------|--------|--------|-----------------------------|
+|1| DC Motor| 6| 12V| 300mA| 300mA for 1 wheel, total 1800mA for six wheels|
 |2| Buzzer| 1| 5V| 10mA| 10mA|
 |3| LED| 2| 2V| 20mA| 40mA|
 |4| IR Proximity Sensor| 1| 5V| 35mA| 35mA|
-|5| Tilt Sensor| 1| 3.3| 10mA| 10mA|   
+|5| Tilt Sensor| 1| 3.3V| 10mA| 10mA| 
+|6| Arduino Uno| 1| 5V|100mA|100mA| 
+|7| Temperature Sensor| 1| 5V|20mA|
+**# Total Power Requirement**
 
-**# Required Voltage and Current Supplies**
+*For 12V-1800mA, 2V-40mA, 5V-165mA, 3.3V-10mA 
+By multiplying the Factor of Safety (FOS) = 1.2 we get:
+Required supply for 12V is (1800mA x 1.2)= 2160mA= 2.16A, for 2V is (40mA x 1.2)= 48mA= 0.048A, for 5V is (165mA x 1.2)= 198mA= 0.198A,for 3.3V is 
+(10mA x 1.2)= 12mA= 0.012A
 
-* 12V 300mA Supply
-Assuming the factor of safety (FOS) as 1.2
 
