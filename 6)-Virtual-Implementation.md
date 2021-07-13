@@ -22,6 +22,10 @@ ARDUINO UNO
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/arduino%20uno.png)
 
+TILT SENSOR 
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/21052a782bae151c68a13eb10526680f378ef481/tilt%20sensor.png)
+
 BUZZER
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/777adc34405a9f631158c002505129f5834c58b2/buzzer.png)
