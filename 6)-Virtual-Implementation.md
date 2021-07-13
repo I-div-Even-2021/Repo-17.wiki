@@ -105,7 +105,7 @@ _**# 3) Tilt Sensor:**_
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png)
 
-** #
+
 
 
 **# Battery Sizing**
@@ -118,6 +118,7 @@ _**# 3) Tilt Sensor:**_
 |5| Tilt Sensor| 1| 3.3V| 10mA| 10mA| 
 |6| Arduino Uno| 1| 5V|100mA|100mA| 
 |7| Temperature Sensor| 1| 5V|20mA|
+
 **# Total Power Requirement**
 
 *For 12V-1800mA, 2V-40mA, 5V-165mA, 3.3V-10mA 
