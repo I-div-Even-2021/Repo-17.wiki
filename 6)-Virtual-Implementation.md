@@ -78,7 +78,7 @@ https://www.tinkercad.com/things/gIvaIL386Wz-brilliant-bigery-vihelmo/editel?sha
 |4| Temperature Sensor| 1| To detect high or low temperatures | L=35mm,W=13mm,H=5mm|21g|
 |5| Tilt Sensor| 1| To measure the angle of tilt| L=30mm,W=14mm,H=6mm|440g|
 |6| IR Proximity Sensor| 1| To detect the distance until the obstacle| L=58mm,W=17.6mm|50g|
-|7| Single Strand Wires(Red,Green,Yellow,Blue)| As much as required| For connections| -|negligible|
+|7| Single Strand Wires(Red,Black,Yellow,Blue,Orange)| As much as required| For connections| -|negligible|
 |8| DC motor(10-15V)|1| For converting of energies| L=131.8mm,W=36mm,H=36mm|100g|
 |9| Wheels| 4-6| For moving the vehicle| diameter=10cm|104g|
 |10| Piezo| 1| For alerting the different temperatures| L=8mm,W=12mm,H=8mm|1.6g|
