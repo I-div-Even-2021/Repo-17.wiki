@@ -103,8 +103,14 @@ _**# 2) IR Proximity Sensor:**_
 
 _**# 3) Tilt Sensor:**_
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png)
+![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png) 
 
+**# Motor Sizing**
+
+* DC MOTOR
+
+Diameter of the wheel=(d) = 4cm = 0.04m
+Volume of the links = 
 
 
 
