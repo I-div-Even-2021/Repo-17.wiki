@@ -117,7 +117,7 @@ _**# 3) Tilt Sensor:**_
 |4| IR Proximity Sensor| 1| 5V| 35mA| 35mA|
 |5| Tilt Sensor| 1| 3.3V| 10mA| 10mA| 
 |6| Arduino Uno| 1| 5V|100mA|100mA| 
-|7| Temperature Sensor| 1| 5V|20mA|
+|7| Temperature Sensor| 1| 5V|20mA|20mA|
 
 **# Total Power Requirement**
 
