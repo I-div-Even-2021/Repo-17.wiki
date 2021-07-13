@@ -56,9 +56,9 @@ https://www.tinkercad.com/things/2jnUOavV2Bl-cool-hillar/editel?sharecode=O_JQTV
 
 3)Tilt Sensor:
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/3f4c4d555cab8e78161aa286460d36798af8d603/Screenshot%20(687).png)
 
-https://www.tinkercad.com/things/clQ6Spav2pR-frantic-snaget-albar/editel?sharecode=gYhziVJEezWWXbmAPpWzpBze0mkmUMxejoylWPI1hio
+
+
 
 4)Temperature Sensor:
 
@@ -74,11 +74,11 @@ https://www.tinkercad.com/things/gIvaIL386Wz-brilliant-bigery-vihelmo/editel?sha
 |-----|---------------|---------|--------------| ----------| ------|
 |1 |Arduino |1 |- |L=68.6mm,W=53.4mm,H=12.5mm|25g|
 |2| Breadboard| 1| - |L=55mm,W=85mm,H=9.7mm|39g|
-|3| LED| 1| For alarming| diameter 10mm|45g|
+|3| LED| 2| For alarming| diameter 10mm|45g|
 |4| Temperature Sensor| 1| To detect high or low temperatures | L=35mm,W=13mm,H=5mm|21g|
 |5| Tilt Sensor| 1| To measure the angle of tilt| L=30mm,W=14mm,H=6mm|440g|
 |6| IR Proximity Sensor| 1| To detect the distance until the obstacle| L=58mm,W=17.6mm|50g|
-|7| Single Strand Wires(Red,Black,Yellow,Blue,Orange)| As much as required| For connections| -|negligible|
+|7| Single Strand Wires(Red , Black , Yellow)| As much as required| For connections| -|negligible|
 |8| DC motor(10-15V)|1| For converting of energies| L=131.8mm,W=36mm,H=36mm|100g|
 |9| Wheels| 4-6| For moving the vehicle| diameter=10cm|104g|
 |10| Piezo| 1| For alerting the different temperatures| L=8mm,W=12mm,H=8mm|1.6g|
@@ -103,7 +103,7 @@ _**# 3) Tilt Sensor:**_
 |-----|----------|---------|--------|--------|--------------|
 |1| DC Motor| 1| 12V| 300mA| 300mA|
 |2| Buzzer| 1| 5V| 10mA| 10mA|
-|3| LED| 1| 2V| 20mA| 20mA|
+|3| LED| 2| 2V| 20mA| 40mA|
 |4| IR Proximity Sensor| 1| 5V| 35mA| 35mA|
 |5| Tilt Sensor| 1| 3.3| 10mA| 10mA|   
 
