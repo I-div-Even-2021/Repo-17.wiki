@@ -117,7 +117,7 @@ _**# 3) Tilt Sensor:**_
 
 **Total Volume of the links = (14 x 2 x 0.5 cm^3+ 20 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3)+(7 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3+ 11 x 2 x 0.5 cm^3)
 
-                         ** = 2(14+20+7)cm^3 +2(7+7+11)cm^3
+                          = 2(14+20+7)cm^3 +2(7+7+11)cm^3
 
                          ** = 2(41)cm^3 + 2(25)cm^3
 
