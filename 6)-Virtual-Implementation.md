@@ -93,7 +93,7 @@ https://www.tinkercad.com/things/jGFuDUKXy2d-grand-crift-kieran/editel?sharecode
 |7| Single Strand Wires(Red , Black , Yellow)| As much as required| For connections| -|negligible|
 |8| DC motor(10-15V)|1| For converting of energies| L=131.8mm,W=36mm,H=36mm|100g|
 |9| Wheels| 6| For moving the vehicle| diameter=10cm|104g|
-|10| Piezo| 1| For alerting the different temperatures| L=8mm,W=12mm,H=8mm|1.6g|
+|10| Buzzer| 1| For alerting the different temperatures| L=8mm,W=12mm,H=8mm|1.6g|
 
 *Flowcharts:
 
@@ -113,41 +113,41 @@ _**# 3) Tilt Sensor:**_
 
 * DC MOTOR
 
-**Diameter of the wheel=(d) = 4cm = 0.04m
+Diameter of the wheel=(d) = 4cm = 0.04m
 
-**Total Volume of the links = (14 x 2 x 0.5 cm^3+ 20 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3)+(7 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3+ 11 x 2 x 0.5 cm^3)
+Total Volume of the links = (14 x 2 x 0.5 cm^3+ 20 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3)+(7 x 2 x 0.5 cm^3+ 7 x 2 x 0.5 cm^3+ 11 x 2 x 0.5 cm^3)
 
                           = 2(14+20+7)cm^3 +2(7+7+11)cm^3
 
-                         ** = 2(41)cm^3 + 2(25)cm^3
+                          = 2(41)cm^3 + 2(25)cm^3
 
-                         ** = 82 cm^3+ 50 cm^3
+                          = 82 cm^3+ 50 cm^3
 
-                         ** =132 cm^3
+                          =132 cm^3
 
-**Density of the aluminium sheet = 2.70 g/cm^3
+Density of the aluminium sheet = 2.70 g/cm^3
 
-**Mass of the links = Density x volume = 2.70 x 132
+Mass of the links = Density x volume = 2.70 x 132
 
-                **= 356.40 g = 0.3564 kg
+                  = 356.40 g = 0.3564 kg
 
-**Weight of the wheel = (104 x 6)g = 624g
+Weight of the wheel = (104 x 6)g = 624g
 
-**Total mass of the body = 356.40 g + 624g = 980.40 g = 0.9804 kg
+Total mass of the body = 356.40 g + 624g = 980.40 g = 0.9804 kg
 
-**g = 9.8 m\s^2
+g = 9.8 m\s^2
 
-**T=(M x g x d)/2= (0.9804 x 9.8 x 0.1)/2 
+T=(M x g x d)/2= (0.9804 x 9.8 x 0.1)/2 
 
-             ** T = 0.9607/2
+              T = 0.9607/2
 
-             ** T = 0.4803 kg-cm
+              T = 0.4803 kg-cm
 
-**T(total torque) = T x Factor of safety
+T(total torque) = T x Factor of safety
 
-               ** = 0.4803 x 1.5
+                = 0.4803 x 1.5
 
-               ** = 0.7204 kg-cm
+                = 0.7204 kg-cm
 
 **# Considering the total torque value, we are using the 12V,30 rpm DC Motor, that has the torque of 4 kg-cm. 
 
