@@ -133,21 +133,23 @@ Mass of the links = Density x volume = 2.70 x 132
 
 Weight of the wheel = (104 x 6)g = 624g
 
-Total mass of the body = 356.40 g + 624g = 980.40 g = 0.9804 kg
+Total mass of the body = Mass of the links + Weight of the wheel + weight of the connector
+
+Total mass of the body = 356.40 g + 624 g + 198 g = 1178.4 g = 1.1784 kg
 
 g = 9.8 m\s^2
 
-T=(M x g x d)/2= (0.9804 x 9.8 x 0.1)/2 
+T=(M x g x d)/2= (1.1784 x 9.8 x 0.1)/2 
 
-              T = 0.9607/2
+              T = 1.1548/2
 
-              T = 0.4803 kg-cm
+              T = 0.5792 kg-cm
 
 T(total torque) = T x Factor of safety
 
-                = 0.4803 x 1.5
+                = 0.5792 x 1.5
 
-                = 0.7204 kg-cm
+                = 0.8688 kg-cm
 
 **# Considering the total torque value, we are using the 12V,30 rpm DC Motor, that has the torque of 4 kg-cm. 
 
