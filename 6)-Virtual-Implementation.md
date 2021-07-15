@@ -44,6 +44,8 @@ STEP CLIMBING BOT
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/ffa0be14cdbeaf093aea9a5f9b16b6247c9b98a0/xyz.png)
 
+![](https://github.com/I-div-Even-2021/Repo-17/blob/1e70ef0b6805656ded6bdc530039e379b30fe250/buggy%20bot%202.png)
+
 *Tinkercad:
 
 1)IR Proximity Sensor:
