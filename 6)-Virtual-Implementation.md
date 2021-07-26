@@ -14,6 +14,10 @@ LED's
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/87d41dfda621600adf2530b9538bd41905ce3376/LED.png)
 
+CONNECTOR
+
+![](https://github.com/I-div-Even-2021/Repo-17/blob/4117c96bb3c311afa1a10e9de78de8c88df91acb/Screenshot%20(711).png)
+
 DC MOTOR
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/7e7d3665df47ed394cf56b79fca7a2853bcebd6e/dc.png)
