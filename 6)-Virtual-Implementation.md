@@ -70,19 +70,18 @@ https://www.tinkercad.com/things/2jnUOavV2Bl-cool-hillar/editel?sharecode=O_JQTV
 
 https://www.tinkercad.com/things/lCwv5QynaCB-magnificent-uusam/editel?sharecode=mAbJheW6ZthgJb2CMnL3ww1P59J_b4TBz7eAozNgbaQ
 
-
-
 4)Temperature Sensor:
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/aa3edffa34610d4ff18957d6c8719ed63a5563c6/Screenshot%20(688).png)
 
 https://www.tinkercad.com/things/gIvaIL386Wz-brilliant-bigery-vihelmo/editel?sharecode=Za7g63USC17fiqUI_7BBRfsx2gIPIBEKBCs--eiVHkQ
 
+
 5)Tinkercad whole circuit with simulation:
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/7fc3cfc048650aa08fdaf8b754886deb96a39587/Screenshot%20(693).png)
+![](https://github.com/I-div-Even-2021/Repo-17/blob/4802b0776c12c5d64b8b744559919c126c48a6ac/Screenshot%20(720).png)
 
-https://www.tinkercad.com/things/jGFuDUKXy2d-grand-crift-kieran/editel?sharecode=y482roK1z4JiGunVygJXkYvE3XUPx_4UHP4-P3kVdCo
+https://www.tinkercad.com/things/jGFuDUKXy2d-grand-crift-kieran/editel?sharecode=ZqZG1Jo5q_sUtEDVhhKcn8cG4KCWUS_o3WrIJlcgyiY
 
 
 
