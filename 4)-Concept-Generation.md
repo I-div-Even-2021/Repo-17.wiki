@@ -37,11 +37,11 @@ concept 1
 
 concept 2
  
-
+![](https://github.com/I-div-Even-2021/Repo-17/blob/8270ee5b553109c9073d9c17432cb97f0902cf1d/WhatsApp%20Image%202021-07-29%20at%202.07.29%20PM.jpeg)
 
 concept 3
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%203.png)
+
 
 
 concept 4
