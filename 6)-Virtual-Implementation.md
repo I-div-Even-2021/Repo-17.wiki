@@ -16,7 +16,7 @@ LED's
 
 CONNECTOR
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/4117c96bb3c311afa1a10e9de78de8c88df91acb/Screenshot%20(711).png)
+![](https://github.com/I-div-Even-2021/Repo-17/blob/463b3a13afcac52dd7e72e059b7f7929693846ea/new%20connector.png)
 
 DC MOTOR
 
