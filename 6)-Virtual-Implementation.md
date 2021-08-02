@@ -64,7 +64,7 @@ https://www.tinkercad.com/things/9J4bz45GSrk-copy-of-pir-motion-sensor-with-ardu
 
 2)DC Motor:
 
-
+![](https://github.com/I-div-Even-2021/Repo-17/blob/5da3b83abd33ae8d5d0b505ace12128b6b3bcd03/Screenshot%20(722).png)
 
 https://www.tinkercad.com/things/2jnUOavV2Bl-cool-hillar/editel?sharecode=DcT2hJ3gH6oZ0DU6y7Ze8jc5uAN2HHw1ckl7nQ3xBvY
 
