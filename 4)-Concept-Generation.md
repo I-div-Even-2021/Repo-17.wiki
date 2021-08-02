@@ -32,7 +32,7 @@ Morphological Chart
 Generated Concepts
 
 concept 1
-![](https://github.com/I-div-Even-2021/Repo-17/blob/30308b82f4ecc47a43b19a6a6dfb9ecccc57b463/stair%20climbing%20bot.jpg)
+
 
 concept 2
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%202.png)
