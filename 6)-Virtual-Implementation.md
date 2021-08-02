@@ -50,7 +50,7 @@ STEP CLIMBING BOT
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/1e70ef0b6805656ded6bdc530039e379b30fe250/buggy%20bot%202.png)
 
-3D Modelling assembly parts zip file
+*3D Modelling assembly parts zip file:
 
 https://github.com/I-div-Even-2021/Repo-17/blob/427b18688ae91d458ac7894d035ff81dbdb15965/step%20climbing%20bot%20_17.zip
 
