@@ -78,7 +78,7 @@ https://www.tinkercad.com/things/lCwv5QynaCB-magnificent-uusam/editel?sharecode=
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/aa3edffa34610d4ff18957d6c8719ed63a5563c6/Screenshot%20(688).png)
 
-https://www.tinkercad.com/things/gIvaIL386Wz-brilliant-bigery-vihelmo/editel?sharecode=Za7g63USC17fiqUI_7BBRfsx2gIPIBEKBCs--eiVHkQ
+https://www.tinkercad.com/things/gIvaIL386Wz-brilliant-bigery-vihelmo/editel?sharecode=5oqouwCZFW4um6isCPmFqrvHw-EJctY9513nGsjHbS0
 
 
 5)Tinkercad whole circuit with simulation:
