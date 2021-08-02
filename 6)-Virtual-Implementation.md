@@ -60,7 +60,7 @@ https://github.com/I-div-Even-2021/Repo-17/blob/427b18688ae91d458ac7894d035ff81d
 
  ![](https://github.com/I-div-Even-2021/Repo-17/blob/b8f63820baf015a33535a892f33ae49248386311/Screenshot%20(685).png)
 
-https://www.tinkercad.com/things/9J4bz45GSrk-copy-of-pir-motion-sensor-with-arduino-blocks/editel?sharecode=sB8oXt-MihJtMusJosBjxf89JEUMe2ihvxorlpJiZsA
+https://www.tinkercad.com/things/9J4bz45GSrk-copy-of-pir-motion-sensor-with-arduino-blocks/editel?sharecode=HBUrR5_nYfbZzZdZNdSiauNXYXF4J8Gb0tz1x2rsiuM
 
 2)DC Motor:
 
