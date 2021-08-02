@@ -35,7 +35,7 @@ DESIGN 3
 
 DESIGN 4
 
-
+![](https://github.com/I-div-Even-2021/Repo-17/blob/911cae0c7209f7bbcedc1f2cca8b0d60bdec1b59/WhatsApp%20Image%202021-07-30%20at%2012.18.38%20PM.jpeg)
 
 
 B.  Justification
@@ -66,7 +66,7 @@ C. Selected Design
 
 Design 4
 
-
+![](https://github.com/I-div-Even-2021/Repo-17/blob/911cae0c7209f7bbcedc1f2cca8b0d60bdec1b59/WhatsApp%20Image%202021-07-30%20at%2012.18.38%20PM.jpeg)
 
 D. Product architecture
 |    Movement   |    Response    |      Sensing and detection   |     Controls   |
