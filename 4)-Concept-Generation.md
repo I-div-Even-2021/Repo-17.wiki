@@ -33,9 +33,10 @@ Generated Concepts
 
 concept 1
 
+![](https://github.com/I-div-Even-2021/Repo-17/blob/3070d3e44c776dfbb21554830a6ad30ea718e744/WhatsApp%20Image%202021-07-29%20at%202.20.25%20PM.jpeg)
 
 concept 2
-![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%202.png)
+ 
 
 
 concept 3
