@@ -22,7 +22,8 @@ Pugh chart
 | |Total|  |23|0|17|33|
 
 DESIGN 1
-![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/stair%20climbing%20bot.jpg)
+
+
 
 DESIGN 2
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%202.png)
