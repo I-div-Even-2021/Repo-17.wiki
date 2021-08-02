@@ -1,3 +1,4 @@
 
-PROBLEM DEFINITION:
-To construct a compact semi-automatic buggy bot which runs on battery as well as solar energy and is capable to climb stairs and sense the temperature of the surrounding and has ability to give an alert signal with rising temperature, having a battery life of 3 hours, along with charging time which does not exceed half an hour.
+*PROBLEM DEFINITION:
+
+To construct a compact semi-automatic buggy bot which runs on battery as well as solar energy and is capable to climb stairs, gives indication whether the machine is "ON" or "OFF" and senses the temperature of the surrounding with the help of Temperature sensor by ringing a Buzzer sound immediately when the buggy bot crosses 25 degree centigrade mark. The “Tilt” sensor is used to indicate the tilt with respect to its chassis of the buggy bot and hence LED blinks to alert the user. The IR proximity sensor is used to sense the obstacle near it and to give a warning by blinking the LED bulb. It also has a battery life of 3 hours, along with charging time which does not exceed more than half an hour.
