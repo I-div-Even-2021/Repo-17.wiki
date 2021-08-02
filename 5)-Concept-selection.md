@@ -27,7 +27,7 @@ DESIGN 1
 
 DESIGN 2
 
-
+![](https://github.com/I-div-Even-2021/Repo-17/blob/911cae0c7209f7bbcedc1f2cca8b0d60bdec1b59/WhatsApp%20Image%202021-07-29%20at%202.07.29%20PM.jpeg)
 
 DESIGN 3
 
@@ -35,7 +35,7 @@ DESIGN 3
 
 DESIGN 4
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%204.png)
+
 
 
 B.  Justification
@@ -66,7 +66,7 @@ C. Selected Design
 
 Design 4
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%204.png)
+
 
 D. Product architecture
 |    Movement   |    Response    |      Sensing and detection   |     Controls   |
