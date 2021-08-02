@@ -118,6 +118,10 @@ _**# 3) Tilt Sensor:**_
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/6f0a829de42430e3eeca8ae991f9e5d4c00c14a6/Screenshot%20(680).png) 
 
+_**# 4)Entire System flowchart:**_
+
+
+
 **# Motor Sizing**
 
 * DC MOTOR
