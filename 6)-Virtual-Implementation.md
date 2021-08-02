@@ -72,7 +72,7 @@ https://www.tinkercad.com/things/2jnUOavV2Bl-cool-hillar/editel?sharecode=DcT2hJ
 
 ![](https://github.com/I-div-Even-2021/Repo-17/blob/415d91915ad77a439743f6435bbebbab93af7ea4/Screenshot%20(691).png)
 
-https://www.tinkercad.com/things/lCwv5QynaCB-magnificent-uusam/editel?sharecode=mAbJheW6ZthgJb2CMnL3ww1P59J_b4TBz7eAozNgbaQ
+https://www.tinkercad.com/things/lCwv5QynaCB-magnificent-uusam/editel?sharecode=D_VWKWAhwg1awThVPqzPEYC8jgF9WTMowo3Yf1K042I
 
 4)Temperature Sensor:
 
