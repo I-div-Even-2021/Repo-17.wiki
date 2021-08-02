@@ -41,12 +41,13 @@ concept 2
 
 concept 3
 
-
+![](https://github.com/I-div-Even-2021/Repo-17/blob/c7889a87ba41083012141ecf8510dff0d13f1a85/Screenshot%20(724).png)
 
 
 concept 4
 
-![](https://github.com/I-div-Even-2021/Repo-17/blob/5fec186312e4c90fdf723e00c610f603ca63d08b/concept%204.png)
+
+
 
 
 	
